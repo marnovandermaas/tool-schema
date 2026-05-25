@@ -2,9 +2,25 @@
 
 This is a machine and human readable schema for specifying tools in a project.
 
-Tested with ajv: `npm install -g ajv-cli`
+## Python test
 
-## Tests:
+Set up your Python virtual environment:
+```sh
+uv venv
+uv sync --all-extras
+```
+
+Enter the environment and run the validate script:
+```sh
+source .venv/bin/activate
+python json_schema_validate.py
+```
+
+It should output: "JSON schema test passed."
+
+## Node test
+
+Tested with ajv: `npm install -g ajv-cli`
 
 ```
 > ajv --spec=draft2020 -s tool_schema.json -d valid_tool_data.json

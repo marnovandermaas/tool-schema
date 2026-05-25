@@ -1,0 +1,24 @@
+# Copyright lowRISC contributors.
+# Licensed under the Apache License, Version 2.0, see LICENSE for details.
+# SPDX-License-Identifier: Apache-2.0
+
+[project]
+name = "tool_schema"
+version = "0.0.0"
+description = "Tool schema for lowRISC projects."
+requires-python = ">=3.10"
+
+dependencies = [
+    "jsonschema>=4.26.0",
+    "ruff>=0.9.6",
+]
+
+[tool.setuptools]
+py-modules = []
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "SIM", "PTH", "C4", "A", "RUF", "PERF"]
