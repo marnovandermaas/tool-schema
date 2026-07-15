@@ -40,3 +40,14 @@ invalid_tool_data.json invalid
   }
 ]
 ```
+
+## Contributing
+
+Feel free to open an issue if there is something you would like to change in this repository.
+Do not open a pull request unless agreed to in an issue first.
+
+## Licensing
+
+Unless otherwise noted, everything in this repository is covered by the Apache License, Version 2.0 (see [LICENSE](LICENSE) for full text).
+
+DONOTMERGE
