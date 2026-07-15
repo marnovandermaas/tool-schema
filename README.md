@@ -49,3 +49,5 @@ Do not open a pull request unless agreed to in an issue first.
 ## Licensing
 
 Unless otherwise noted, everything in this repository is covered by the Apache License, Version 2.0 (see [LICENSE](LICENSE) for full text).
+
+DONOTMERGE
