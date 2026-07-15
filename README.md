@@ -40,3 +40,7 @@ invalid_tool_data.json invalid
   }
 ]
 ```
+
+## Licensing
+
+Unless otherwise noted, everything in this repository is covered by the Apache License, Version 2.0 (see [LICENSE](LICENSE) for full text).
